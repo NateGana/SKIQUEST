@@ -1,0 +1,40 @@
+<!DOCTYPE html>
+<html lang="en"><head><meta charset="UTF-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>SKIQUEST – Skiing Academy & Simulator</title>
+<link rel="stylesheet" href="css/style.css"><link rel="stylesheet" href="css/simulator.css"><link rel="stylesheet" href="css/responsive.css">
+</head><body data-theme="dark">
+<div id="loader">❄ SKIQUEST loading…</div>
+<header id="topbar"><button id="menuBtn" aria-label="Menu">☰</button><b>⛷ SKIQUEST</b></header>
+<aside id="side"><div class="logo">⛷ SKIQUEST<small>Learn the Mountain. Master the Slopes.</small></div>
+<nav id="nav">
+<button data-v="dashboard">🏔 Dashboard</button><button data-v="academy">📘 Skiing Academy</button><button data-v="equipment">🎿 Equipment</button><button data-v="training">🎯 Training</button><button data-v="simulator">⛷ Ski Simulator</button><button data-v="explorer">🗺 Mountain Explorer</button><button data-v="glossary">📖 Glossary</button><button data-v="quiz">❓ Knowledge Quiz</button><button data-v="achievements">🏆 Achievements</button><button data-v="profile">⚙ Profile & Settings</button>
+</nav></aside>
+<main>
+<section class="view" id="dashboard">
+<div class="hero"><svg viewBox="0 0 800 200" preserveAspectRatio="none"><path d="M0 200 L120 70 L200 130 L330 30 L460 140 L580 60 L700 130 L800 80 V200Z" fill="#9fd4f2" opacity=".35"/><path d="M0 200 L90 120 L210 160 L350 90 L520 170 L650 110 L800 170 V200Z" fill="#eaf6ff" opacity=".5"/></svg>
+<h1>Your Journey to the Slopes Starts Here.</h1><p>Skiing uses gravity, balance and edge control to glide downhill. Learn the real-world basics, then practise on the virtual mountain.</p>
+<button class="btn big" data-go="simulator">START SKIING</button> <button class="btn ghost big" data-go="academy">EXPLORE LESSONS</button></div>
+<h2>Your Progress</h2><div class="grid stats" id="stats"></div>
+<h2>Difficulty Levels</h2><div class="grid"><div class="card">🟢 <b>Green Circle</b><br>Beginner</div><div class="card">🔵 <b>Blue Square</b><br>Intermediate</div><div class="card">⚫ <b>Black Diamond</b><br>Advanced</div><div class="card">⚫⚫ <b>Double Black</b><br>Expert</div></div>
+<h2>Featured Destinations <small>(fictional)</small></h2><div class="grid" id="featured"></div>
+<h2>Featured Challenges</h2><div class="grid" id="challenges"></div>
+</section>
+<section class="view" id="academy"></section>
+<section class="view" id="equipment"><h2>Equipment Explorer</h2><p>Click any item to see what it does.</p><div class="grid" id="equipGrid"></div><div class="card" id="equipInfo">Select an item.</div></section>
+<section class="view" id="training"></section>
+<section class="view" id="simulator">
+<div id="hud"><span>Speed <b id="hSpeed">0</b> km/h</span><span>Dist <b id="hDist">0</b> m</span><span>Score <b id="hScore">0</b></span><span>Time <b id="hTime">0</b>s</span><span id="hMode"></span><span>Lives <b id="hLives">3</b></span><button class="btn small" id="pauseBtn">Pause</button></div>
+<div id="stage"><canvas id="cv" width="960" height="540"></canvas><div id="overlay"></div></div>
+<div id="touch"><button data-k="left">◀</button><button data-k="up">▲ Go</button><button data-k="down">▼ Brake</button><button data-k="jump">Jump</button><button data-k="right">▶</button></div>
+<p class="hint">W/↑ accelerate · S/↓ brake · A/D or ←/→ turn · Space jump · P pause · R restart · C camera</p></section>
+<section class="view" id="explorer"></section>
+<section class="view" id="glossary"><h2>Glossary</h2><input id="gSearch" placeholder="Search skiing terms…"><div id="gList"></div></section>
+<section class="view" id="quiz"></section>
+<section class="view" id="achievements"><h2>Achievements</h2><div class="grid" id="achGrid"></div></section>
+<section class="view" id="profile"></section>
+</main><div id="toast"></div>
+<script src="data/lessons.js"></script><script src="data/glossary.js"></script><script src="data/quiz-questions.js"></script><script src="data/destinations.js"></script>
+<script src="js/storage.js"></script><script src="js/navigation.js"></script><script src="js/lessons.js"></script><script src="js/equipment.js"></script>
+<script src="js/mountain.js"></script><script src="js/skier.js"></script><script src="js/simulator.js"></script><script src="js/training.js"></script>
+<script src="js/quiz.js"></script><script src="js/achievements.js"></script><script src="js/profile.js"></script><script src="js/app.js"></script>
+</body></html>
