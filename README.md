@@ -1,5 +1,5 @@
 # SKIQUEST – Skiing Academy & Simulator
-*Learn the Mountain. Master the Slopes.* Vanilla HTML/CSS/JS, no backend, no build step.
+*Learn the Mountain. Master the Slopes.* Vanilla HTML/CSS/JS, no backend, no build step
 
 ## Run it
 1. Extract `SKIQUEST.zip`.  2. Open the folder in VS Code.  3. Double-click `index.html` (or use the Live Server extension).
